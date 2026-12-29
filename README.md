@@ -1,0 +1,2 @@
+# site-gateway
+static edge
